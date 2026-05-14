@@ -1,0 +1,16 @@
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\bin\Debug\NFCTestApp.exe.config
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\bin\Debug\NFCTestApp.exe
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\bin\Debug\NFCTestApp.pdb
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\bin\Debug\PCSC.dll
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\bin\Debug\PCSC.Iso7816.dll
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\bin\Debug\PCSC.pdb
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\bin\Debug\PCSC.Iso7816.pdb
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.csproj.AssemblyReference.cache
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.Properties.Resources.resources
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.csproj.GenerateResource.cache
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.csproj.CoreCompileInputs.cache
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.csproj.Up2Date
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.exe
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.pdb
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.MainFrm.resources
+C:\Users\dot11\Desktop\フィジカルコンピューティング工房\実機\探し物ゲーム\NFCテスト\NFCTestApp\obj\Debug\NFCTestApp.WriteFrm.resources
